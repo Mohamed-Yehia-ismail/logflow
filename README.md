@@ -19,6 +19,7 @@ source ──> parse ──> validate ──> ... ──> sink
 
 - [ARCHITECTURE.md](ARCHITECTURE.md): the design of every increment
 - [docs/class-diagrams](docs/class-diagrams): UML class diagrams of increments 1-5
+- [docs/DESIGN-PATTERNS.md](docs/DESIGN-PATTERNS.md): the design patterns used in increments 1-5
 - [assignments/adapter-pattern](assignments/adapter-pattern): Assignment 8, an Adapter pattern example
 
 ## Requirements
@@ -240,6 +241,7 @@ sources in `include/` and `src/`:
 logflow/
 ├── logflow                         launcher script
 ├── Makefile  CMakeLists.txt  CHANGELOG.md  README.md  ARCHITECTURE.md
+├── docs/DESIGN-PATTERNS.md          design patterns used in increments 1-5
 ├── docs/class-diagrams/            UML class diagrams of increments 1-5
 ├── assignments/adapter-pattern/    Assignment 8: Adapter pattern example
 ├── configs/                        report configurations, dirty-*.yaml, empty-input.yaml
@@ -273,4 +275,5 @@ Other assignments of the course, also tagged:
 | Tag  | Assignment |
 |------|------------|
 | `uml-diagrams` | Class diagrams of increments 1-5 |
+| `design-patterns` | Assignment 7: design patterns used in increments 1-5 |
 | `odev8` | Assignment 8: the Adapter design pattern |
