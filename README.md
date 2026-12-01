@@ -15,6 +15,12 @@ source ──> parse ──> validate ──> ... ──> sink
              └──────────┴──> dead-letter sink
 ```
 
+## Documentation
+
+- [ARCHITECTURE.md](ARCHITECTURE.md): the design of every increment
+- [docs/class-diagrams](docs/class-diagrams): UML class diagrams of increments 1-5
+- [assignments/adapter-pattern](assignments/adapter-pattern): Assignment 8, an Adapter pattern example
+
 ## Requirements
 
 - A C++17 compiler (clang++ or g++)
@@ -234,6 +240,8 @@ sources in `include/` and `src/`:
 logflow/
 ├── logflow                         launcher script
 ├── Makefile  CMakeLists.txt  CHANGELOG.md  README.md  ARCHITECTURE.md
+├── docs/class-diagrams/            UML class diagrams of increments 1-5
+├── assignments/adapter-pattern/    Assignment 8: Adapter pattern example
 ├── configs/                        report configurations, dirty-*.yaml, empty-input.yaml
 ├── data/                           access-small.log, access-dirty.log, access-empty.log
 ├── include/logflow/
@@ -259,3 +267,10 @@ logflow/
 | `v3` | 3: Composition: Filtering, Projection and the Pipeline Builder |
 | `v4` | 4: Configuration-Driven Composition and the Stage Registry |
 | `v5` | 5: Error Handling, Validation and the Dead-Letter Channel |
+
+Other assignments of the course, also tagged:
+
+| Tag  | Assignment |
+|------|------------|
+| `uml-diagrams` | Class diagrams of increments 1-5 |
+| `odev8` | Assignment 8: the Adapter design pattern |
