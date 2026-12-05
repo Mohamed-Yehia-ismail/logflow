@@ -1,4 +1,23 @@
-# LogFlow
+<h1 align="center">LogFlow</h1>
+
+<p align="center">
+  <b>A YAML-configured pipe-and-filter log processor in modern C++</b>
+</p>
+
+<p align="center">
+  <img alt="C++17" src="https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white">
+  <img alt="CMake" src="https://img.shields.io/badge/build-CMake-064F8C?logo=cmake&logoColor=white">
+  <img alt="GoogleTest" src="https://img.shields.io/badge/tests-144%20passing-2EA44F?logo=googletest&logoColor=white">
+  <img alt="Line coverage" src="https://img.shields.io/badge/line%20coverage-99.87%25-2EA44F">
+  <img alt="Function coverage" src="https://img.shields.io/badge/function%20coverage-100%25-2EA44F">
+  <a href="https://github.com/Mohamed-Yehia-ismail/logflow/releases"><img alt="Release" src="https://img.shields.io/github/v/release/Mohamed-Yehia-ismail/logflow?label=release"></a>
+</p>
+
+<p align="center">
+  5 incremental releases · ~5,200 lines of C++17 (library and tests) · 4 error policies with a dead-letter channel · stage registry with configuration validation
+</p>
+
+---
 
 LogFlow is a small log-processing system built as a **pipeline** of components:
 a *source* produces records, *stages* transform or filter them, and a *sink* consumes them.
